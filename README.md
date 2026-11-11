@@ -13,7 +13,7 @@ I like fun and/or interesting tools and I work across the stack, mostly in Go, R
 
 ## Tech & tools
 
-`Go` · `Rust` · `Python` · `TypeScript` · `React` · `Shell` · `Temporal` · `just` · `SQLite` · `DuckDB` · `ClickHouse` · `MySQL` · `Postgres` · `Git` · `CLIs` · `developer tooling`
+`Go` · `Rust` · `Python` · `TypeScript` · `React` · `astro` · `Shell` · `Temporal` · `just` · `SQLite` · `DuckDB` · `ClickHouse` · `MySQL` · `Postgres` · `Git` · `CLIs` · `developer tooling`
 
 _Also plenty of Java in a past life._
 
@@ -23,3 +23,4 @@ _Also plenty of Java in a past life._
 - GitHub: [@jysf](https://github.com/jysf)
 - LinkedIn: [jyashinsky](https://www.linkedin.com/in/jyashinsky/)
 - Blog: [blog](https://www.jysf.org/blog/)
+- Mr Whiskers Portfolio: [photo site whose images are checked and built with crustyimg on every pull reques](https://mrwhiskers.jysf.org)
