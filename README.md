@@ -24,4 +24,4 @@ _Also plenty of Java in a past life._
 - GitHub: [@jysf](https://github.com/jysf)
 - LinkedIn: [jyashinsky](https://www.linkedin.com/in/jyashinsky/)
 - Blog: [blog](https://www.jysf.org/blog/)
-- Mr Whiskers Portfolio: [photo site whose images are checked and built with crustyimg on every pull reques](https://mrwhiskers.jysf.org)
+- Mr Whiskers Portfolio: [photo site](https://mrwhiskers.jysf.org) whose images are checked and built with crustyimg on every pull request
