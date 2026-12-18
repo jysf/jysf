@@ -11,7 +11,7 @@ I like fun and/or interesting tools and I work across the stack, mostly in Go, R
 - **[spec-driven-template](https://github.com/jysf/spec-driven-template)** (Shell) — a project template for spec-driven development.
 - **[bragfile000](https://github.com/jysf/bragfile000)** (Go) — a CLI for capturing brag-file entries.
 - **[lut-rs](https://github.com/jysf/lut-rs)** (Rust) — small, pure-Rust library for reading, writing and applying .cube colour lookup tables (1D and 3D)
-- **[diamond-exif](https://github.com/jysf/diamond-exif)** (Rust) — Pure-Rust, panic-free EXIF/XMP/IPTC/ICC reader, writer and stripper,
+- **[diamond-exif](https://github.com/jysf/diamond-exif)** (Rust) — pure-Rust, panic-free library for reading, writing and stripping image metadata (EXIF/XMP/IPTC/ICC).
 - **[zany-animal-slots](https://github.com/jysf/zany-animal-slots)** (React / TypeScript) — a playful slots game · [have fun](https://zany-animal-slots.jysf.org/?utm_source=github&utm_medium=profile-readme&utm_campaign=github-profile)
 
 
